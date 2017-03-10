@@ -4,11 +4,11 @@ Create an Ionic App using two web services where one of them is knowledge servic
 
 ![](https://github.com/shankarpentyala07/CS5551-LabAssignment7/blob/master/Document/wireframe.JPG)
 
-![](https://github.com/shankarpentyala07/CS5551-LabAssignment7/blob/master/Document/Wireframe1.JPG)
+![](https://github.com/shankarpentyala07/CS5551-LabAssignment7/blob/master/Document/wireframe1.JPG)
 
-![](https://github.com/shankarpentyala07/CS5551-LabAssignment7/blob/master/Document/webframe4.JPG)
+![](https://github.com/shankarpentyala07/CS5551-LabAssignment7/blob/master/Document/wireframe4.JPG)
 
-![](https://github.com/shankarpentyala07/CS5551-LabAssignment7/blob/master/Document/Wireframe5.JPG)
+![](https://github.com/shankarpentyala07/CS5551-LabAssignment7/blob/master/Document/wireframe5.JPG)
 
 ![](https://github.com/shankarpentyala07/CS5551-LabAssignment7/blob/master/Document/lab7-3.JPG)
 
